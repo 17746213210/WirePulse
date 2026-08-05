@@ -1,6 +1,5 @@
 import Foundation
 
-/// 不可变配置 + async/await（设计模式不同于 OC Delegate + AFNetworking）
 public final class WirePulseClient {
     public var origin: URL?
     public var presetBearer: String?

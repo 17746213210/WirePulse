@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'WirePulse'
-  s.version          = '1.0.0'
+  s.version          = '1.0.1'
   s.summary          = 'Lightweight HTTP fetch and submit utilities in Swift.'
   s.description      = <<-DESC
 WirePulse provides fetch and submit over URLSession using async/await.

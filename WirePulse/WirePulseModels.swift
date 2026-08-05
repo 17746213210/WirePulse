@@ -17,11 +17,8 @@ public enum WirePulseError: Error, LocalizedError {
 }
 
 public enum WirePulseType {
-    /// 不带 Authorization，不读 preset
     case skip
-    /// Bearer；字符串为空时使用 presetBearer
     case bearer(String? = nil)
-    /// Authorization 原样；字符串为空时使用 presetRawAuthorization
     case raw(String? = nil)
 }
 

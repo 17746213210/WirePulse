@@ -60,3 +60,6 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# GitHub 本地仓库元数据（不进 GitHub 远程）
+.git.github/
