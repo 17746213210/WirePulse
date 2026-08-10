@@ -7,7 +7,7 @@ WirePulse provides fetch and submit over URLSession using async/await.
   DESC
   s.homepage         = 'https://github.com/17746213210/WirePulse'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
-  s.author           = { 'KyleWhale' => 'kylej@bluewhaletech.pro' }
+  s.author           = { 'WirePulse' => 'wirepulse@localpods.dev' }
   s.source           = { :git => 'https://github.com/17746213210/WirePulse.git', :tag => s.version.to_s }
 
   s.ios.deployment_target = '15.0'
